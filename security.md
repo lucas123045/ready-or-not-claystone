@@ -189,6 +189,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Ready or Not · Updated 2026-12-31 · Shared under the MIT License*
+*Ready or Not · Updated 2027-01-01 · Shared under the MIT License*
 
-<!-- updated 2026-12-31 -->
+<!-- updated 2027-01-01 -->
